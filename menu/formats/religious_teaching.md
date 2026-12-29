@@ -91,3 +91,13 @@ Copy `videos/quran_calm/` (plan.py, build_audio.py, shots.js, sets.js, cards.js,
 - Type 1 short fix: `videos/remember/`. Type 2 kind correction: `videos/rumor/` (phone chat) and `videos/wudu/` (two people standing and walking on a prayer mat, a bathroom sign pop, a checklist phone, four-word steps card). Type 3 POV + dua: `videos/dua_worry/` (acted-out opening with phone close-ups, the dua card, the "ALSO SAY IT WHEN" card).
 ## Sensitive topics (correcting how someone worships)
 Warm, never scolding (Amina asks "can I share a quick reminder from the Quran?"). Say ONLY what the verse says. No rulings. The last line sends details to "a teacher you trust". Tell Dalia to have someone she trusts check the message before posting.
+
+## DEEP LESSON (REINSTATED by Dalia, Dec 2026: "I want more of a lesson, something from the Quran and how it is relevant to daily life; this feels surface level")
+The long lesson is BACK (2.5 to 4 minutes), as the main format for faith-strengthening videos. The short videos (types 1 to 3) stay for quick reminders. A deep lesson is NOT always a phone or a role-play: vary the approach (a conflict acted out and resolved, a word study with the Arabic words, the same idea in other places of the Quran, a daily-life test, a reflection question, a try-it-for-7-days step).
+Structure (Quran only, no hadith, no rulings, no tafsir):
+1. **The conflict, acted out** (about 25 s). A real situation, ends unresolved. Header on frame 0 says what she will learn ("3 THINGS THE QURAN TEACHES ABOUT ...").
+2. **The main verse, slowly** (about 40 s): Arabic, then word by word (the word-by-word meanings come from the Quran.com data, never from memory), then what the verse itself says (its own context is allowed: only what its words say).
+3. **The same idea in other verses** (about 60 s): 2 to 3 other verses on the same theme, each with its simple meaning and the one-line lesson. Cross-references INSIDE the Quran are the source of depth.
+4. **Daily life** (about 60 s): 2 to 3 short acted situations (family, work, friends, spouse, kids), not only phones. Each: the situation, the verse that applies, what she does differently.
+5. **Reflection + recall** (about 20 s): one question to think about, "which will you try today?", a short recall of the three ideas, a 7-day try-it step.
+Quality rules are the same (lint, lines check, audio check, movement report, fit sheet, faces under cards, header on frame 0). Pace: a cut every 1.5 to 3 seconds. Old examples: `videos/quran_calm/`, `near/`, `ease/`, `change/`.
