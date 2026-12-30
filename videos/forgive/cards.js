@@ -1,16 +1,13 @@
-// Info cards for "Small change starts inside". The Arabic is copied from the Uthmani Quran text (api.alquran.cloud, checked). The meanings in simple English are ours (not word for word).
+// Info cards for "3 things the Quran teaches about forgiving". The Arabic is copied BY CODE from the Uthmani Quran text (verse_*_uthmani.txt, api.alquran.cloud) and checked with tools/arabic_source_check.py. The meanings in simple English are ours (close to the verses, nothing added).
 export const CARDS = {
-  v1311: `<div class="ref">Ar-Ra'd · 13:11 (part of the verse)</div>
-    <div class="ar">إِنَّ ٱللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا۟ مَا بِأَنفُسِهِمْ</div>
-    <div class="en">Truly, Allah does not change the condition of a people until they change what is inside themselves.</div>`,
-  refrain: `<div class="num">THE WHOLE LESSON</div><div class="head" style="font-size:44px;line-height:1.15;margin-top:6px">Change starts <span style="color:#ff6fae">INSIDE</span> you.<br>Start small.</div>`,
-  breathe: `<div class="num">BREATHE WITH ME</div><div class="head" style="font-size:38px;margin-top:6px">in ... and out</div><div class="tip">then think of one small thing</div>`,
-  w_yugh: `<div class="num">WORD 1 OF 3</div><div class="ar word">يُغَيِّرُ</div><div class="tr">yughayyiru</div><div class="mean">changes</div><div class="tip">makes different</div>`,
-  w_qawm: `<div class="num">WORD 2 OF 3</div><div class="ar word">قَوْمٍ</div><div class="tr">qawm</div><div class="mean">a people</div><div class="tip">a group, a community</div>`,
-  w_anf: `<div class="num">WORD 3 OF 3</div><div class="ar word" style="font-size:66px">أَنفُسِهِمْ</div><div class="tr">anfusihim</div><div class="mean">themselves</div><div class="tip">what is inside them</div>`,
-  step1: `<div class="step"><b>1</b><span>PICK</span></div><div class="head">One tiny thing</div><div class="body">So small it feels almost silly. Read one verse. Say one dua. Phone down ten minutes before bed.</div>`,
-  step2: `<div class="step"><b>2</b><span>PAIR</span></div><div class="head">Stick it to a habit</div><div class="body">After you pray, read one verse. After you brush your teeth, say one dua.</div>`,
-  step3: `<div class="step"><b>3</b><span>ASK</span></div><div class="head">Ask Allah for help</div><div class="body">Change is hard. Say these Quran words as you start your tiny thing.</div>`,
-  v15: `<div class="ref">Al-Fatihah · 1:5</div><div class="ar word" style="font-size:46px;line-height:1.9">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ</div><div class="tr" style="font-size:24px">Iyyaka na'budu wa iyyaka nasta'in</div><div class="en small">You alone we worship, and You alone we ask for help.</div>`,
-  recap: `<div class="num">THE LESSON</div><div class="head" style="margin:4px 0 8px">Change starts inside you.</div><ol><li>PICK</li><li>PAIR</li><li>ASK</li></ol><div class="num">TRY IT FOR 7 DAYS</div><div class="ar small">حَتَّىٰ يُغَيِّرُوا۟ مَا بِأَنفُسِهِمْ</div>`,
+  v2422: `<div class="ref">An-Nur · 24:22 (part of the verse)</div>
+    <div class="ar" style="font-size:38px">وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ ۗ أَلَا تُحِبُّونَ أَن يَغْفِرَ ٱللَّهُ لَكُمْ</div>
+    <div class="en">Let them pardon and overlook. Would you not like that Allah should forgive you?</div>`,
+  refrain: `<div class="num">THE WHOLE LESSON</div><div class="head" style="font-size:42px;line-height:1.15;margin-top:6px">We <span style="color:#ff6fae">FORGIVE</span>,<br>hoping Allah forgives us.</div>`,
+  w_pardon: `<div class="num">PHRASE 1 OF 2</div><div class="ar word" style="font-size:52px">وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟</div><div class="tr">walya'fu walyasfahu</div><div class="mean">let them pardon, and let them overlook</div><div class="tip">let the wrong go, and stop going back to it</div>`,
+  w_forgive: `<div class="num">PHRASE 2 OF 2</div><div class="ar word" style="font-size:44px;line-height:1.9">أَلَا تُحِبُّونَ أَن يَغْفِرَ ٱللَّهُ لَكُمْ</div><div class="tr" style="font-size:22px">ala tuhibbuna an yaghfira Allahu lakum</div><div class="mean" style="font-size:26px">would you not like that Allah should forgive you?</div>`,
+  step1: `<div class="step"><b>1</b><span>HOLD</span></div><div class="head">Hold your anger first</div><div class="ar small" style="font-size:34px">وَٱلْكَٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ</div><div class="body">Aal-Imran 3:134 (part): those who restrain anger and pardon people. Allah loves the doers of good.</div>`,
+  step2: `<div class="step"><b>2</b><span>REPAIR</span></div><div class="head">Pardon and make it right</div><div class="ar small" style="font-size:34px">فَمَنْ عَفَا وَأَصْلَحَ فَأَجْرُهُۥ عَلَى ٱللَّهِ</div><div class="body">Ash-Shura 42:40 (part): whoever pardons and makes things right, their reward is with Allah.</div>`,
+  step3: `<div class="step"><b>3</b><span>BETTER</span></div><div class="head">Answer with better</div><div class="ar small" style="font-size:34px">ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ</div><div class="body">Fussilat 41:34 (part): repel evil with what is better, and the one who was an enemy may become like a devoted friend.</div>`,
+  recap: `<div class="num">THE LESSON</div><div class="head" style="margin:4px 0 8px">We forgive, hoping Allah forgives us.</div><ol><li>HOLD your anger</li><li>REPAIR it</li><li>ANSWER better</li></ol><div class="num">TRY ONE FOR 7 DAYS</div><div class="ar small">وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟</div>`,
 };

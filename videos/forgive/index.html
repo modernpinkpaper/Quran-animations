@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset="utf-8"><title>Small change starts inside</title>
+<!doctype html><html><head><meta charset="utf-8"><title>Forgiveness lesson</title>
 <style>
 @font-face{font-family:"AmiriQ";src:url(fonts/amiri-arabic-400-normal.woff2) format("woff2");font-weight:400}
 @font-face{font-family:"AmiriQ";src:url(fonts/amiri-arabic-700-normal.woff2) format("woff2");font-weight:700}
@@ -42,7 +42,7 @@ canvas{display:block}
 ol{margin:6px 0 10px;padding:0 0 0 38px;text-align:left;font:800 28px/1.4 "Liberation Sans",Arial,sans-serif;color:#2a2147}li::marker{color:#ff6fae;font-weight:900}
 </style></head><body><div id="wrap"><div id="cv"></div>
 <div class="ov" id="vig"></div><div class="ov" id="flash"></div>
-<div class="ov" id="hdr"><div class="box" id="hbox"><div class="l1">A QURAN LESSON · 2 MINUTES</div><div class="l2" id="hl2">3 easy ways to<br><b>change a habit</b></div><div class="chips" id="hchips"><span class="chip">1 PICK</span><span class="chip">2 PAIR</span><span class="chip">3 ASK</span></div></div></div>
+<div class="ov" id="hdr"><div class="box" id="hbox"><div class="l1">A QURAN LESSON · 3 MINUTES</div><div class="l2" id="hl2">3 things about<br><b>forgiving</b></div><div class="chips" id="hchips"><span class="chip">1 HOLD</span><span class="chip">2 REPAIR</span><span class="chip">3 BETTER</span></div></div></div>
 <div class="ov" id="card"><div class="pill" id="cardin"></div></div>
 <div class="ov" id="cap"><span class="who" id="capwho"></span><span class="txt" id="captxt"></span></div>
 <div class="ov" id="fade"></div></div>
@@ -191,7 +191,7 @@ window.renderFrame = t => {
     // promise header: big in the first seconds (the whole pitch on frame 0), then a slim but READABLE bar that stays; the chip of the current habit lights up
   { const bigEnd = TL.lines[3].v0 - 0.1, k = clamp((t - bigEnd) / 0.5), box = $('hbox'), chips = [...$('hchips').children], mix = (a, b) => (a + (b - a) * k).toFixed(1);
     $('hbox').children[0].style.cssText = `opacity:${(1 - k).toFixed(2)};height:${mix(22, 0)}px;overflow:hidden`;
-    $('hl2').style.fontSize = mix(44, 25) + 'px'; $('hl2').innerHTML = k > 0.5 ? '3 easy ways to <b>change a habit</b>' : '3 easy ways to<br><b>change a habit</b>';
+    $('hl2').style.fontSize = mix(44, 25) + 'px'; $('hl2').innerHTML = k > 0.5 ? '3 things about <b>forgiving</b>' : '3 things about<br><b>forgiving</b>';
     chips.forEach(c => { c.style.fontSize = mix(22, 15) + 'px'; c.style.padding = mix(7, 4) + 'px ' + mix(14, 10) + 'px'; }); $('hchips').style.marginTop = mix(8, 4) + 'px'; box.style.marginTop = mix(14, 8) + 'px'; box.style.padding = `${mix(10, 6)}px ${mix(22, 16)}px ${mix(12, 8)}px`;
     const act = { act1: 0, act2: 1, act3: 2 }[S.id]; const n1 = TL.lines[1].v1, cl = TL.lines.filter(l => l.scene === TL.scenes.findIndex(s => s.id === 'close')); chips.forEach((c, i) => c.classList.toggle('on', (act === i) || (S.id === 'close' && cl[1] && t > cl[1].v0 + 0.45 * i + 0.1) || (t < bigEnd && t > n1 - 1.75 + 0.55 * i))); }
   $('fade').style.opacity = clamp((t - (TOTAL - 0.8)) / 0.7).toFixed(3);
